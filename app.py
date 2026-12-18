@@ -8,7 +8,7 @@ def home():
     <h1>Welcome to My DevOps Project!</h1>
     <h2>Python Flask Web Application</h2>
     <p>Deployed using AWS EC2, GitHub, Jenkins, Docker, ECR and ECS.</p>
-    <p>Version 1.0</p>
+    <p>Version 2.0</p>
      """
 
 @app.route("/health")
